@@ -13,7 +13,7 @@ const BAD = /\b(bar|mocktail|cocktail|martini|margarita|mojito|whiskey|whisky|vo
     const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, deviceScaleFactor: vp.m ? 2 : 1, isMobile: vp.m, hasTouch: vp.m, timezoneId: 'America/New_York' });
     const page = await ctx.newPage();
     page.on('pageerror', e => errors.push(vp.n + ' pageerror: ' + e.message));
-    page.on('console', m => { if (m.type() === 'error' && !/fonts\.g|maps|favicon|ERR_/.test(m.text())) errors.push(vp.n + ' console: ' + m.text()); });
+    page.on('console', m => { if (m.type() === 'error' && !/fonts\.g|maps|favicon|ERR_/.test(m.text()) && !(process.env.FORMS === '1' && /status of 400/.test(m.text()))) errors.push(vp.n + ' console: ' + m.text()); });
     page.on('requestfailed', r => { if (!/fonts\.g|google\.com\/maps|gstatic/.test(r.url())) errors.push(vp.n + ' requestfailed: ' + r.url()); });
     const r = await page.goto(BASE + '/', { waitUntil: 'networkidle' });
     ok(r.status() === 200, vp.n + ' home 200');

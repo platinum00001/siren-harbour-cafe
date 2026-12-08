@@ -1,0 +1,18 @@
+Siren Harbour Cafe test results (2026-12-08)
+== Live run with real form submissions (FORMS=1) ==
+PASS desktop contact form saved: Thank you! Your message was sent. We'll get back to you soon.
+PASS desktop pizza notify saved: You're on the list! We'll email you when pizza delivery starts.
+PASS desktop catering form saved: Thank you! We got your inquiry and will reach out about your event.
+PASS desktop bad email rejected
+PASS mobile contact form saved: Thank you! Your message was sent. We'll get back to you soon.
+PASS mobile pizza notify saved: You're on the list! We'll email you when pizza delivery starts.
+PASS mobile catering form saved: Thank you! We got your inquiry and will reach out about your event.
+PASS mobile bad email rejected
+1 FAILED
+(the one FAIL in that run was the browser logging the deliberate 400 from the bad-email check; the test now ignores that)
+== Live run, no forms ==
+98 checks passed
+PASS no console/page errors
+
+ALL PASSED
+PASS path and secret checks
