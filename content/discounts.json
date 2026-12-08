@@ -1,0 +1,26 @@
+{
+  "heading": "Discounts & Community Perks",
+  "intro": "We want this to be a neighborhood place. These are placeholders the owner will confirm before opening.",
+  "items": [
+    {
+      "title": "Locals",
+      "text": "A neighbor discount for Woods Hole and Falmouth residents.",
+      "status": "Placeholder: details coming soon"
+    },
+    {
+      "title": "First responders & military",
+      "text": "A thank-you discount for fire, police, EMS and military.",
+      "status": "Placeholder: details coming soon"
+    },
+    {
+      "title": "Students & teachers",
+      "text": "A little something for students and school staff.",
+      "status": "Placeholder: details coming soon"
+    },
+    {
+      "title": "Bagel card",
+      "text": "A stamp card for regulars.",
+      "status": "Placeholder: details coming soon"
+    }
+  ]
+}

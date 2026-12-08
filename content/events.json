@@ -1,0 +1,26 @@
+{
+  "heading": "Special Events",
+  "intro": "We love a gathering by the water. Dates below are examples to confirm. Follow us for announcements.",
+  "items": [
+    {
+      "title": "Pondside Bagel Brunch",
+      "status": "Date to be announced",
+      "text": "A relaxed weekend brunch on the deck with bagels, coffee and views of Eel Pond. (placeholder, owner to confirm)"
+    },
+    {
+      "title": "Community Coffee Hour",
+      "status": "Date to be announced",
+      "text": "A calm, welcoming hour to meet neighbors over coffee. Everyone is welcome. (placeholder, owner to confirm)"
+    },
+    {
+      "title": "Pizza Launch Night",
+      "status": "Coming soon",
+      "text": "We'll celebrate when pizza delivery starts. Join the notify list to be first to know. (placeholder, owner to confirm)"
+    },
+    {
+      "title": "Your Event Here",
+      "status": "Inquire",
+      "text": "Birthdays, showers, team breakfasts, retirement parties and meetings. Tell us about it on the catering page."
+    }
+  ]
+}

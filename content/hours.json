@@ -1,0 +1,48 @@
+{
+  "timezone": "America/New_York",
+  "note": "PLACEHOLDER: opening hours are not announced yet. Edit them in /admin > Hours.",
+  "days": [
+    {
+      "day": "Monday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Tuesday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Wednesday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Thursday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Friday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Saturday",
+      "open": "",
+      "close": "",
+      "closed": false
+    },
+    {
+      "day": "Sunday",
+      "open": "",
+      "close": "",
+      "closed": false
+    }
+  ]
+}

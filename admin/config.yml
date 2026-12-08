@@ -1,0 +1,176 @@
+# Sveltia CMS configuration. Edits are committed to GitHub (platinum00001/siren-harbour-cafe).
+backend:
+  name: github
+  repo: platinum00001/siren-harbour-cafe
+  branch: main
+  # Sveltia lets editors sign in with a GitHub personal access token (no server needed). See SETUP.md section 4.
+
+publish_mode: simple
+media_folder: img
+public_folder: /img
+site_url: https://siren-harbour-cafe.vercel.app
+logo_url: https://siren-harbour-cafe.vercel.app/img/logo.png
+locale: en
+
+collections:
+  - name: site
+    label: "Site content"
+    files:
+      - name: menu
+        label: "Menu"
+        file: content/menu.json
+        format: json
+        fields:
+          - { name: note, label: "Note shown above the menu", widget: string }
+          - name: sections
+            label: "Menu sections"
+            widget: list
+            label_singular: "section"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: "ID (lowercase, no spaces, used in links)", widget: string }
+              - { name: title, label: "Section title", widget: string }
+              - { name: blurb, label: "Short line under the title", widget: string, required: false }
+              - name: items
+                label: "Items"
+                widget: list
+                label_singular: "item"
+                summary: "{{fields.name}}"
+                fields:
+                  - { name: name, label: "Name", widget: string }
+                  - { name: desc, label: "Description (do not put prices here)", widget: text, required: false }
+                  - { name: tags, label: "Tags", widget: select, multiple: true, required: false, options: [popular, gf, soon, new] }
+                  - { name: image, label: "Photo (optional)", widget: image, required: false, choose_url: false }
+      - name: byo
+        label: "Build-your-own bagel"
+        file: content/byo.json
+        format: json
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro", widget: text }
+          - { name: note, label: "Note under the builder", widget: text }
+          - name: steps
+            label: "Steps"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: "ID (leave as is for existing steps)", widget: string }
+              - { name: title, label: "Step title", widget: string }
+              - { name: type, label: "Pick one or many", widget: select, options: [single, multi] }
+              - { name: max, label: "Max picks (multi only)", widget: number, value_type: int, required: false }
+              - { name: options, label: "Options", widget: list, field: { name: option, label: "Option", widget: string } }
+      - name: events
+        label: "Special events"
+        file: content/events.json
+        format: json
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro text", widget: text }
+          - name: items
+            label: "Events"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: status, label: "Date / status (e.g. Saturday June 6, 9 AM)", widget: string }
+              - { name: text, label: "Details", widget: text }
+      - name: discounts
+        label: "Discounts & perks"
+        file: content/discounts.json
+        format: json
+        fields:
+          - { name: heading, label: "Heading", widget: string }
+          - { name: intro, label: "Intro text", widget: text }
+          - name: items
+            label: "Discounts"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "What it is", widget: text }
+              - { name: status, label: "Status label (change 'Placeholder' to e.g. 'Available now')", widget: string }
+      - name: hours
+        label: "Hours"
+        file: content/hours.json
+        format: json
+        fields:
+          - { name: timezone, label: "Time zone (leave as is)", widget: string, default: "America/New_York" }
+          - { name: note, label: "Hours note", widget: text }
+          - name: days
+            label: "Days"
+            widget: list
+            collapsed: true
+            summary: "{{fields.day}}"
+            fields:
+              - { name: day, label: "Day", widget: string }
+              - { name: closed, label: "Closed all day?", widget: boolean, default: false }
+              - { name: open, label: "Opens (24-hour, e.g. 07:00). Leave blank until hours are set.", widget: string, required: false }
+              - { name: close, label: "Closes (24-hour, e.g. 15:00)", widget: string, required: false }
+      - name: settings
+        label: "Contact, links & ordering"
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: name, label: "Business name", widget: string }
+          - { name: tagline, label: "Tagline", widget: string }
+          - { name: street, label: "Street address (replace the placeholder)", widget: string }
+          - { name: city, label: "City", widget: string }
+          - { name: state, label: "State", widget: string }
+          - { name: zip, label: "ZIP", widget: string }
+          - { name: mapQuery, label: "Map / directions search text", widget: string }
+          - { name: phone, label: "Phone (as shown). Blank hides phone links.", widget: string, required: false }
+          - { name: tel, label: "Phone for tap-to-call (+15085550100)", widget: string, required: false }
+          - { name: email, label: "Public email (blank hides it)", widget: string, required: false }
+          - { name: facebookUrl, label: "Facebook page URL", widget: string, required: false }
+          - { name: instagramUrl, label: "Instagram URL", widget: string, required: false }
+          - { name: tiktokUrl, label: "TikTok URL", widget: string, required: false }
+          - { name: xUrl, label: "X (Twitter) URL", widget: string, required: false }
+          - { name: googleBusinessUrl, label: "Google Business Profile URL", widget: string, required: false }
+          - { name: squareOnlineUrl, label: "Square Online ordering link (blank = 'coming soon' buttons)", widget: string, required: false }
+          - { name: pizzaOrderUrl, label: "Pizza ordering link (used when Pizza status is 'live')", widget: string, required: false }
+          - { name: pizzaStatus, label: "Pizza status", widget: select, options: [coming_soon, live] }
+          - { name: siteUrl, label: "Site URL", widget: string }
+          - { name: hoursNote, label: "Hours disclaimer", widget: text }
+          - { name: priceNote, label: "Price note", widget: text }
+          - { name: apiUrl, label: "Forms API URL (do not change)", widget: string }
+          - { name: publishableKey, label: "Supabase publishable key (do not change)", widget: string }
+          - { name: llmEndpoint, label: "Optional AI helper endpoint (leave blank)", widget: string, required: false }
+          - { name: owner, label: "Owner", widget: string, required: false }
+          - { name: placeholderNote, label: "Internal note", widget: text, required: false }
+      - name: ask
+        label: "Ask Us answers (advanced)"
+        file: content/ask-kb.json
+        format: json
+        fields:
+          - { name: welcome, label: "Welcome message", widget: text }
+          - name: chips
+            label: "Quick-suggestion chips"
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: "Button label", widget: string }
+              - { name: q, label: "Question it asks", widget: string }
+          - name: intents
+            label: "Answers"
+            widget: list
+            summary: "{{fields.id}}"
+            fields:
+              - { name: id, label: "ID", widget: string }
+              - { name: keywords, label: "Keywords people might say", widget: list, field: { name: keyword, label: "Keyword", widget: string } }
+              - { name: answer, label: "Answer (HTML allowed)", widget: text }
+              - { name: speak, label: "Spoken version (plain text)", widget: text }
+              - name: actions
+                label: "Buttons"
+                widget: list
+                required: false
+                fields:
+                  - { name: label, label: "Label", widget: string }
+                  - { name: href, label: "Link (tel, facebook, order, directions, contact, #section or URL)", widget: string }
+                  - { name: ext, label: "Opens in new tab", widget: boolean, required: false }
+                  - { name: primary, label: "Highlight", widget: boolean, required: false }
+          - name: fallback
+            label: "When the helper doesn't know"
+            widget: object
+            fields:
+              - { name: answer, label: "Answer (HTML)", widget: text }
+              - { name: speak, label: "Spoken", widget: text }

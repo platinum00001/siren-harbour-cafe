@@ -1,0 +1,562 @@
+{
+  "welcome": "Hi, I'm the Ask Us helper. Ask me about our New York bagels, coffee, pizza delivery, catering, events, discounts or where we are. You can type, or tap the microphone and speak.",
+  "chips": [
+    {
+      "label": "Menu",
+      "q": "What's on the menu?"
+    },
+    {
+      "label": "Bagels",
+      "q": "Tell me about your bagels"
+    },
+    {
+      "label": "Build your own",
+      "q": "Can I build my own bagel?"
+    },
+    {
+      "label": "Pizza",
+      "q": "When is pizza delivery starting?"
+    },
+    {
+      "label": "Catering",
+      "q": "Do you do private catering?"
+    },
+    {
+      "label": "Discounts",
+      "q": "Do you have discounts?"
+    },
+    {
+      "label": "Outdoor seating",
+      "q": "Do you have outdoor seating?"
+    },
+    {
+      "label": "Location",
+      "q": "Where are you located?"
+    }
+  ],
+  "intents": [
+    {
+      "id": "hours",
+      "keywords": [
+        "hours",
+        "open",
+        "close",
+        "closing",
+        "closed",
+        "opening",
+        "what time",
+        "today",
+        "weekend",
+        "when are you",
+        "when do you"
+      ],
+      "answer": "<b>Our opening hours haven't been announced yet.</b><br>{hours_list}<small>{hours_note}</small>",
+      "speak": "Our opening hours haven't been announced yet. Please check back soon, or use the contact form.",
+      "actions": [
+        {
+          "label": "Contact us",
+          "href": "contact"
+        },
+        {
+          "label": "Call",
+          "href": "tel"
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "keywords": [
+        "menu",
+        "food",
+        "eat",
+        "serve",
+        "serving",
+        "popular",
+        "recommend",
+        "best",
+        "dishes",
+        "offer",
+        "light bites",
+        "snack",
+        "breakfast",
+        "lunch"
+      ],
+      "answer": "{menu_overview}<br><small>{price_note}</small>",
+      "speak": "We serve New York style bagels with fresh schmears, bagel sandwiches, coffee and espresso drinks, cold drinks and light bites. Pizza delivery is coming soon. Prices are not listed online yet, so see the counter.",
+      "actions": [
+        {
+          "label": "See the menu",
+          "href": "#menu",
+          "primary": true
+        },
+        {
+          "label": "Build your own bagel",
+          "href": "#build"
+        }
+      ]
+    },
+    {
+      "id": "bagels",
+      "keywords": [
+        "bagel",
+        "bagels",
+        "new york",
+        "ny style",
+        "schmear",
+        "cream cheese",
+        "everything bagel",
+        "toasted"
+      ],
+      "answer": "We make <b>New York-style bagels</b>: boiled, then baked, chewy inside with a shiny crust. Choose from plain, everything, sesame, poppy seed, salt, onion, cinnamon raisin, pumpernickel and whole wheat, then add any schmear. You can also <b>build your own bagel</b> on the home page.",
+      "speak": "We make New York style bagels, boiled then baked. Pick your bagel, your schmear and your toppings, or build your own on the home page.",
+      "actions": [
+        {
+          "label": "Build your own",
+          "href": "#build",
+          "primary": true
+        },
+        {
+          "label": "Bagel menu",
+          "href": "#bagels"
+        }
+      ]
+    },
+    {
+      "id": "lox",
+      "keywords": [
+        "lox",
+        "salmon",
+        "smoked salmon",
+        "nova",
+        "capers"
+      ],
+      "answer": "Yes! Our <b>Lox &amp; Schmear</b> bagel comes with smoked salmon, cream cheese, capers, red onion and tomato. You can also add lox to any bagel in the <b>Build Your Own</b> tool.",
+      "speak": "Yes! Our lox and schmear bagel comes with smoked salmon, cream cheese, capers, red onion and tomato. You can also add lox to any bagel with the build your own tool.",
+      "actions": [
+        {
+          "label": "See bagel sandwiches",
+          "href": "#sandwiches",
+          "primary": true
+        },
+        {
+          "label": "Build your own",
+          "href": "#build"
+        }
+      ]
+    },
+    {
+      "id": "byo",
+      "keywords": [
+        "build your own",
+        "byo",
+        "custom",
+        "create my own",
+        "make my own",
+        "customize"
+      ],
+      "answer": "Yes! Use the <b>Build Your Own Bagel</b> tool: pick a bagel, a schmear, up to three toppings and a few extras, and we'll make it for you.",
+      "speak": "Yes! Use the build your own bagel tool on the home page to pick your bagel, schmear, toppings and extras.",
+      "actions": [
+        {
+          "label": "Build your own",
+          "href": "#build",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "keywords": [
+        "coffee",
+        "espresso",
+        "latte",
+        "cappuccino",
+        "cold brew",
+        "tea",
+        "drink",
+        "drinks",
+        "beverage",
+        "beverages",
+        "oat milk",
+        "almond milk",
+        "iced"
+      ],
+      "answer": "We pour <b>coffee and espresso drinks</b>, hot or iced: drip, americano, espresso, cappuccino, latte, flat white, cortado, mocha, cold brew, chai, hot chocolate and tea. We also have lemonade, iced tea, sparkling water and smoothies. Ask us about oat, almond and dairy milk.",
+      "speak": "We serve coffee and espresso drinks hot or iced, plus tea, lemonade, iced tea and smoothies. Ask us about oat, almond and dairy milk.",
+      "actions": [
+        {
+          "label": "Coffee menu",
+          "href": "#coffee",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "keywords": [
+        "pizza",
+        "pizzas",
+        "pie",
+        "slice",
+        "slices",
+        "pizza delivery",
+        "notify"
+      ],
+      "answer": "<b>Pizza delivery is coming soon!</b> Join the notify list on the home page and we'll email you the day it starts.",
+      "speak": "Pizza delivery is coming soon. Join the notify list on the home page and we'll let you know the day it starts.",
+      "actions": [
+        {
+          "label": "Join the notify list",
+          "href": "#pizza",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "catering",
+      "keywords": [
+        "catering",
+        "cater",
+        "private event",
+        "party",
+        "events",
+        "event",
+        "birthday",
+        "shower",
+        "meeting",
+        "reception",
+        "large order",
+        "platter",
+        "platters",
+        "group",
+        "book"
+      ],
+      "answer": "We offer <b>private catering and events</b>, in the cafe or delivered: bagel and schmear platters, coffee service and light bites. Tell us the date, guest count and what you have in mind on the catering page.",
+      "speak": "We offer private catering and events, in the cafe or delivered. Send us the date, guest count and your ideas on the catering page.",
+      "actions": [
+        {
+          "label": "Catering inquiry",
+          "href": "catering.html",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "keywords": [
+        "special events",
+        "upcoming",
+        "calendar",
+        "whats happening",
+        "brunch",
+        "community hour",
+        "live music",
+        "launch"
+      ],
+      "answer": "{specials}",
+      "speak": "We host special events by the water. Dates will be posted on the home page as soon as they are set.",
+      "actions": [
+        {
+          "label": "See events",
+          "href": "#events",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "discounts",
+      "keywords": [
+        "discount",
+        "discounts",
+        "deal",
+        "deals",
+        "coupon",
+        "local",
+        "locals",
+        "veteran",
+        "veterans",
+        "first responder",
+        "first responders",
+        "military",
+        "student",
+        "students",
+        "teacher",
+        "teachers",
+        "senior",
+        "stamp",
+        "loyalty",
+        "punch card",
+        "perk",
+        "perks"
+      ],
+      "answer": "{discounts}",
+      "speak": "We're planning discounts for locals, first responders and military, and students and teachers. The details are still being confirmed, so please check back soon.",
+      "actions": [
+        {
+          "label": "See perks",
+          "href": "#discounts",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "gf",
+      "keywords": [
+        "gluten",
+        "gluten free",
+        "gf",
+        "celiac",
+        "allergy",
+        "allergies",
+        "allergic",
+        "dietary",
+        "wheat",
+        "vegan",
+        "vegetarian",
+        "dairy free",
+        "nut"
+      ],
+      "answer": "We can often help with dietary needs. We offer a <b>gluten-free bagel option</b> and plenty of vegetarian choices. Our kitchen handles wheat, nuts and dairy, so we <b>cannot promise</b> a fully allergen-free space. Please tell us about any allergy when you order.",
+      "speak": "We can often help with dietary needs, but our kitchen handles wheat, nuts and dairy, so we cannot promise an allergen free space. Please tell us about any allergy when you order.",
+      "actions": [
+        {
+          "label": "Contact us",
+          "href": "contact"
+        }
+      ]
+    },
+    {
+      "id": "seating",
+      "keywords": [
+        "outdoor",
+        "outside",
+        "seating",
+        "deck",
+        "patio",
+        "view",
+        "views",
+        "water",
+        "waterfront",
+        "eel pond",
+        "harbour",
+        "harbor",
+        "boats",
+        "dog",
+        "dogs",
+        "dog friendly"
+      ],
+      "answer": "Yes, we have <b>outdoor seating</b> on the waterfront with views of Eel Pond and the boats in the harbour. Grab a bagel and a coffee and settle in.",
+      "speak": "Yes, we have outdoor seating on the waterfront, with views of Eel Pond and the boats in the harbour.",
+      "actions": [
+        {
+          "label": "Directions",
+          "href": "directions",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "keywords": [
+        "where",
+        "location",
+        "address",
+        "directions",
+        "map",
+        "find you",
+        "parking",
+        "located",
+        "drive",
+        "how do i get",
+        "near",
+        "ferry",
+        "steamship",
+        "water street",
+        "woods hole",
+        "falmouth"
+      ],
+      "answer": "<b>{name}</b><br>{address}<br>On Water Street in the Woods Hole harbour, by Eel Pond and close to the Steamship Authority ferry. <small>Our exact street number will be posted here soon.</small>",
+      "speak": "We're on Water Street in the Woods Hole harbour, by Eel Pond and close to the Steamship Authority ferry. Our exact street number will be posted soon.",
+      "actions": [
+        {
+          "label": "Get directions",
+          "href": "directions",
+          "ext": true,
+          "primary": true
+        },
+        {
+          "label": "See the map",
+          "href": "#location"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "keywords": [
+        "order",
+        "online",
+        "delivery",
+        "deliver",
+        "takeout",
+        "take out",
+        "to go",
+        "pickup",
+        "pick up",
+        "square",
+        "doordash",
+        "door dash"
+      ],
+      "answer": "{order_text}",
+      "speak": "Online ordering is coming soon. Pizza delivery is coming soon too. For now, stop by the counter, and join the notify list on the home page.",
+      "actions": [
+        {
+          "label": "Order",
+          "href": "order",
+          "primary": true
+        },
+        {
+          "label": "Pizza notify list",
+          "href": "#pizza"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "keywords": [
+        "recovery",
+        "sober",
+        "sobriety",
+        "community",
+        "welcoming",
+        "safe space",
+        "support",
+        "help",
+        "hotline",
+        "988",
+        "addiction",
+        "mental health",
+        "alcohol",
+        "alcohol free",
+        "triggering"
+      ],
+      "answer": "We want Siren Harbour Cafe to be a calm, welcoming place for everyone, including people in recovery. Our menu is all coffee, tea and cold drinks. If you or someone you love needs support, call or text <b>988</b>, or the SAMHSA helpline at <b>1-800-662-4357</b>.",
+      "speak": "We want this to be a calm, welcoming place for everyone, including people in recovery. If you need support, call or text 988, or the SAMHSA helpline at 1 800 662 4357.",
+      "actions": [
+        {
+          "label": "Community page",
+          "href": "community.html",
+          "primary": true
+        },
+        {
+          "label": "Cape Island Cafe",
+          "href": "https://capeislandcafe.com/recovery-cafe.html",
+          "ext": true
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "keywords": [
+        "phone",
+        "call",
+        "number",
+        "contact",
+        "email",
+        "message",
+        "reach",
+        "social",
+        "facebook",
+        "instagram"
+      ],
+      "answer": "You can reach us with the <b>contact form</b> on the home page. {email} Our phone number and social links will be posted here soon.",
+      "speak": "You can reach us with the contact form on the home page. Our phone number and social links will be posted soon.",
+      "actions": [
+        {
+          "label": "Contact form",
+          "href": "contact",
+          "primary": true
+        },
+        {
+          "label": "Call",
+          "href": "tel"
+        },
+        {
+          "label": "Facebook",
+          "href": "facebook"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "keywords": [
+        "about",
+        "who",
+        "owner",
+        "story",
+        "name",
+        "siren",
+        "mermaid",
+        "why",
+        "sister",
+        "cape island"
+      ],
+      "answer": "<b>Siren Harbour Cafe</b> is a waterfront bagel and coffee shop on the Woods Hole harbour: New York-style bagels, coffee, light bites and, soon, pizza delivery. It shares a welcoming, community spirit with our friends at Cape Island Cafe in Falmouth.",
+      "speak": "Siren Harbour Cafe is a waterfront bagel and coffee shop on the Woods Hole harbour, with New York style bagels, coffee, light bites and soon pizza delivery.",
+      "actions": [
+        {
+          "label": "Cape Island Cafe",
+          "href": "https://capeislandcafe.com/",
+          "ext": true
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "keywords": [
+        "price",
+        "prices",
+        "cost",
+        "how much",
+        "expensive",
+        "cheap",
+        "pay",
+        "card",
+        "cash"
+      ],
+      "answer": "{price_note}",
+      "speak": "Prices are not listed online yet. Please see the counter.",
+      "actions": []
+    },
+    {
+      "id": "thanks",
+      "keywords": [
+        "thanks",
+        "thank you",
+        "great",
+        "awesome",
+        "perfect",
+        "cool"
+      ],
+      "answer": "You're welcome! Anything else I can help with?",
+      "speak": "You're welcome! Anything else I can help with?",
+      "actions": []
+    },
+    {
+      "id": "hello",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "howdy"
+      ],
+      "answer": "Hello! Ask me about bagels, coffee, pizza delivery, catering or where we are.",
+      "speak": "Hello! Ask me about bagels, coffee, pizza delivery, catering or where we are.",
+      "actions": []
+    }
+  ],
+  "fallback": {
+    "answer": "I'm not sure about that one. Please use the <a href=\"index.html#contact\">contact form</a> and we'll be happy to help.",
+    "speak": "I'm not sure about that one. Please use the contact form and we'll be happy to help."
+  }
+}

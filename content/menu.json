@@ -1,0 +1,293 @@
+{
+  "note": "Menu items are a starting list and may change. Prices are not listed online yet, so see the counter.",
+  "sections": [
+    {
+      "id": "bagels",
+      "title": "New York-Style Bagels",
+      "blurb": "Boiled, then baked. Chewy inside, shiny crust. Pick any bagel and any schmear.",
+      "items": [
+        {
+          "name": "Plain",
+          "desc": "The classic. Chewy, malty and golden.",
+          "tags": [
+            "popular"
+          ],
+          "image": "img/bagels.webp"
+        },
+        {
+          "name": "Everything",
+          "desc": "Sesame, poppy, garlic, onion and salt.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Sesame",
+          "desc": "Toasted sesame seeds baked right on."
+        },
+        {
+          "name": "Poppy Seed",
+          "desc": "Nutty, crunchy poppy seed crust."
+        },
+        {
+          "name": "Salt",
+          "desc": "Coarse sea salt on a plain bagel."
+        },
+        {
+          "name": "Onion",
+          "desc": "Sweet baked onion on top."
+        },
+        {
+          "name": "Cinnamon Raisin",
+          "desc": "Sweet, plump with raisins and cinnamon."
+        },
+        {
+          "name": "Pumpernickel",
+          "desc": "Dark, earthy and a little sweet."
+        },
+        {
+          "name": "Whole Wheat",
+          "desc": "A hearty, wholesome bagel."
+        },
+        {
+          "name": "Gluten-free bagel",
+          "desc": "Ask us what we have. Our kitchen handles wheat, so we cannot promise a gluten-free kitchen.",
+          "tags": [
+            "gf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schmears",
+      "title": "Schmears",
+      "blurb": "Whipped and spread fresh. Add to any bagel.",
+      "items": [
+        {
+          "name": "Plain Cream Cheese",
+          "desc": "Classic and creamy."
+        },
+        {
+          "name": "Scallion",
+          "desc": "Cream cheese with fresh green onion."
+        },
+        {
+          "name": "Veggie",
+          "desc": "Cream cheese with crunchy chopped vegetables."
+        },
+        {
+          "name": "Honey Walnut",
+          "desc": "Sweet and nutty."
+        },
+        {
+          "name": "Strawberry",
+          "desc": "Fruity and bright."
+        },
+        {
+          "name": "Lox Spread",
+          "desc": "Smoked salmon whipped into cream cheese."
+        },
+        {
+          "name": "Butter",
+          "desc": "Simple, salted and warm on a toasted bagel."
+        },
+        {
+          "name": "Peanut Butter & Jelly",
+          "desc": "A kid favorite on a toasted bagel."
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "title": "Bagel Sandwiches",
+      "blurb": "Built on a fresh bagel and served warm.",
+      "items": [
+        {
+          "name": "Bacon, Egg & Cheese",
+          "desc": "The New York breakfast classic.",
+          "tags": [
+            "popular"
+          ]
+        },
+        {
+          "name": "Egg & Cheese",
+          "desc": "Fluffy egg and melted cheese."
+        },
+        {
+          "name": "Lox & Schmear",
+          "desc": "Smoked salmon, cream cheese, capers, red onion and tomato.",
+          "tags": [
+            "popular"
+          ],
+          "image": "img/bagels.webp"
+        },
+        {
+          "name": "The Eel Pond",
+          "desc": "Egg, avocado, tomato and greens on an everything bagel."
+        },
+        {
+          "name": "Turkey & Avocado",
+          "desc": "Sliced turkey, avocado, lettuce and tomato."
+        },
+        {
+          "name": "Veggie Delight",
+          "desc": "Cream cheese, cucumber, tomato, onion and greens."
+        },
+        {
+          "name": "Breakfast Sausage Bagel",
+          "desc": "Sausage, egg and cheese."
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee & Espresso",
+      "blurb": "Hot or iced. Ask about oat, almond and dairy milk.",
+      "items": [
+        {
+          "name": "Drip Coffee",
+          "desc": "Fresh brewed, the house blend.",
+          "tags": [
+            "popular"
+          ],
+          "image": "img/coffee.webp"
+        },
+        {
+          "name": "Americano",
+          "desc": "Espresso with hot water."
+        },
+        {
+          "name": "Espresso",
+          "desc": "Rich and short."
+        },
+        {
+          "name": "Cappuccino",
+          "desc": "Espresso with silky steamed milk and foam."
+        },
+        {
+          "name": "Latte",
+          "desc": "Espresso with steamed milk. Hot or iced."
+        },
+        {
+          "name": "Flat White",
+          "desc": "Smooth and strong with velvety milk."
+        },
+        {
+          "name": "Cortado",
+          "desc": "Equal parts espresso and warm milk."
+        },
+        {
+          "name": "Mocha",
+          "desc": "Espresso with chocolate and steamed milk."
+        },
+        {
+          "name": "Cold Brew",
+          "desc": "Slow-steeped and smooth, over ice."
+        },
+        {
+          "name": "Chai Latte",
+          "desc": "Spiced tea with steamed milk."
+        },
+        {
+          "name": "Hot Chocolate",
+          "desc": "Rich and warming."
+        },
+        {
+          "name": "Tea",
+          "desc": "Hot or iced tea. Ask for today's choices."
+        }
+      ]
+    },
+    {
+      "id": "bites",
+      "title": "Light Bites",
+      "blurb": "Something small to go with your coffee.",
+      "items": [
+        {
+          "name": "Yogurt Parfait",
+          "desc": "Yogurt layered with granola and fruit."
+        },
+        {
+          "name": "Avocado Toast",
+          "desc": "Smashed avocado on toasted bread with a squeeze of lemon."
+        },
+        {
+          "name": "Fresh Fruit Cup",
+          "desc": "Seasonal fruit."
+        },
+        {
+          "name": "Soup of the Day",
+          "desc": "Ask at the counter what is simmering."
+        },
+        {
+          "name": "Muffins & Pastries",
+          "desc": "Baked goods change daily."
+        },
+        {
+          "name": "Cookies",
+          "desc": "Soft and fresh."
+        },
+        {
+          "name": "Hummus & Veggies",
+          "desc": "Hummus with crunchy vegetables."
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "title": "Cold Drinks",
+      "blurb": "Refreshing, non-alcoholic and easy to take to the waterfront.",
+      "items": [
+        {
+          "name": "Fresh Lemonade",
+          "desc": "Sweet-tart and cold."
+        },
+        {
+          "name": "Iced Tea",
+          "desc": "Brewed fresh."
+        },
+        {
+          "name": "Sparkling Water",
+          "desc": "Plain and bubbly."
+        },
+        {
+          "name": "Fruit Smoothie",
+          "desc": "Blended fruit. Ask for today's flavors."
+        },
+        {
+          "name": "Juice",
+          "desc": "Orange and other juices."
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Pizza (delivery coming soon)",
+      "blurb": "Our pizza delivery is on its way. Join the notify list below to hear first.",
+      "items": [
+        {
+          "name": "Cheese Pizza",
+          "desc": "Classic New York-style cheese.",
+          "tags": [
+            "soon"
+          ],
+          "image": "img/pizza.webp"
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "desc": "Cheese and crisp pepperoni.",
+          "tags": [
+            "soon"
+          ]
+        },
+        {
+          "name": "Veggie Pizza",
+          "desc": "Garden vegetables and cheese.",
+          "tags": [
+            "soon"
+          ]
+        }
+      ]
+    }
+  ]
+}

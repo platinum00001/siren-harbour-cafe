@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://siren-harbour-cafe.vercel.app/sitemap.xml

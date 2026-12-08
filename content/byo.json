@@ -1,0 +1,76 @@
+{
+  "heading": "Build Your Own Bagel",
+  "intro": "Pick a bagel, a schmear, toppings and extras. We'll make it just the way you like it.",
+  "steps": [
+    {
+      "id": "bagel",
+      "title": "Choose your bagel",
+      "type": "single",
+      "options": [
+        "Plain",
+        "Everything",
+        "Sesame",
+        "Poppy Seed",
+        "Salt",
+        "Onion",
+        "Cinnamon Raisin",
+        "Pumpernickel",
+        "Whole Wheat",
+        "Gluten-free (ask us)"
+      ]
+    },
+    {
+      "id": "schmear",
+      "title": "Choose your schmear",
+      "type": "single",
+      "options": [
+        "Plain Cream Cheese",
+        "Scallion",
+        "Veggie",
+        "Honey Walnut",
+        "Strawberry",
+        "Lox Spread",
+        "Butter",
+        "Peanut Butter",
+        "No schmear"
+      ]
+    },
+    {
+      "id": "toppings",
+      "title": "Choose your toppings (up to 3)",
+      "type": "multi",
+      "max": 3,
+      "options": [
+        "Smoked salmon (lox)",
+        "Capers",
+        "Red onion",
+        "Tomato",
+        "Cucumber",
+        "Avocado",
+        "Lettuce",
+        "Fried egg",
+        "Cheddar",
+        "Swiss",
+        "Bacon",
+        "Turkey",
+        "Sausage"
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Make it special",
+      "type": "multi",
+      "max": 3,
+      "options": [
+        "Toasted",
+        "Warmed",
+        "Cut in half",
+        "Extra schmear",
+        "Everything seasoning on top",
+        "Honey drizzle",
+        "Packed to go"
+      ]
+    }
+  ],
+  "note": "Prices are not listed online yet. Extras and toppings may cost a little more at the counter."
+}
